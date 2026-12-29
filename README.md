@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/CRGSLab/crgslab/main/crgslab-logo.png" alt="CRGS Lab checkpoint logo" width="96" height="96">
+
 # CRGS Lab · Corey Alejandro
 
 **When an AI agent says “done,” what evidence should you ask for?**
