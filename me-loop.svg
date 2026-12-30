@@ -11,5 +11,5 @@
 <g text-anchor="middle" fill="#102438" font-family="system-ui,sans-serif" font-size="19" font-weight="650">
 <text x="210" y="40">1 Ask</text><text x="355" y="177">2 Study</text><text x="210" y="313">3 Publish</text><text x="65" y="177">4 Build</text>
 <circle cx="210" cy="170" r="100" fill="#102438"/>
-<g fill="#fff5de" font-family="Georgia,serif" font-size="22" font-weight="400"><text x="210" y="147">Did the AI do</text><text x="210" y="177">stay true to</text><text x="210" y="207">my intent?</text></g>
+<g fill="#fff5de" font-family="Georgia,serif" font-size="22" font-weight="400"><text x="210" y="147">Did the AI</text><text x="210" y="177">stay true to</text><text x="210" y="207">my intent?</text></g>
 <rect x="136" y="90" width="18" height="18" fill="#ff512a"/></g></g></svg>
