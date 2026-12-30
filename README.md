@@ -1,4 +1,4 @@
-![The Me Loop — One question guides every study, paper and product. Did the AI do only what I authorized? 1 Ask → 2 Study → 3 Publish → 4 Build → Repeat.](https://raw.githubusercontent.com/CRGSLab/crgslab/main/me-loop.svg)
+![The Me Loop — Intent is the North Star. Did the AI stay true to my intent? 1 Ask → 2 Study → 3 Publish → 4 Build → Repeat.](https://raw.githubusercontent.com/CRGSLab/crgslab/main/me-loop.svg?v=intent2)
 
 **FEATURED PRODUCT**
 
@@ -6,12 +6,12 @@
 
 **IBM TechXchange 2026 · Top 50 · Solo entry**
 
-Contract Window puts what you authorized beside what the AI actually did.
+Contract Window lets you compare what you meant, what you authorized and what the AI actually did.
 
 <details>
 <summary>How the Me Loop works</summary>
 
-I’m Corey Alejandro, a neurodivergent AI safety research engineer. If I have to reread an entire conversation to remember what I authorized, I have a problem worth studying.
+I’m Corey Alejandro, a neurodivergent AI safety research engineer. An AI can follow every rule I set and still miss what I meant. That gap is where my research starts.
 
 1. **Ask** a question grounded in that experience.
 2. **Study** it with other people to find out what I missed.
@@ -27,7 +27,7 @@ With each new version, I test the same question again.
 
 I built [Contract Window for Bob](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained) as a team of one. IBM recognized it among the 50 top-scoring qualified submissions in the 2026 TechXchange Pre-conference Dev Day Hackathon.
 
-The [demo record](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained/blob/main/reports/bob_demo_session_01.md) documents one run. Whether people catch unauthorized actions sooner remains an open question.
+The [demo record](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained/blob/main/reports/bob_demo_session_01.md) documents one run. Can people spot when an agent drifts from their intent, even within the permissions they gave it? That question remains open.
 
 </details>
 
