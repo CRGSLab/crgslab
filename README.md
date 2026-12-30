@@ -2,7 +2,9 @@
 
 **C**onstitution AI **R**untime **G**overnance **S**ystem
 
-CRGS Lab studies how AI agents drift from human intent and builds tools to catch that drift while agents work.
+**What is AI doing to us—and how do we keep people in charge?**
+
+CRGS Lab studies how AI shapes attention, understanding, interpretation and human agency. The lab builds systems that let people inspect the rules and decisions governing AI as it works.
 
 ## The Elvis Loop
 
