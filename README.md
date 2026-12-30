@@ -1,4 +1,4 @@
-![The Me Loop — Intent is the North Star. Did the AI stay true to my intent? 1 Ask → 2 Study → 3 Publish → 4 Build → Repeat.](https://raw.githubusercontent.com/CRGSLab/crgslab/main/me-loop.svg?v=intent2)
+![The Me Loop — Intent is the North Star. Did the AI stay true to my intent? 1 Ask → 2 Study → 3 Publish → 4 Build → Repeat.](https://raw.githubusercontent.com/CRGSLab/crgslab/66d44197126809aea4ef356cafb35e12503374ec/me-loop.svg)
 
 **FEATURED PRODUCT**
 
