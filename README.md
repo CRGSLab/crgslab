@@ -1,26 +1,41 @@
-![The Me Loop — Intent is the North Star. Did the AI stay true to my intent? 1 Ask → 2 Study → 3 Publish → 4 Build → Repeat.](https://raw.githubusercontent.com/CRGSLab/crgslab/66d44197126809aea4ef356cafb35e12503374ec/me-loop.svg)
+# CRGS Lab
 
-**FEATURED PRODUCT**
+**C**onstitution AI **R**untime **G**overnance **S**ystem
 
-## [Contract Window for Bob ↗](https://coreyalejandro.com/contract-window-for-bob/)
+An AI can follow every rule I set and still miss what I meant. I build tools to catch that drift while the work is happening.
+
+## The Elvis Loop
+
+I use nine checks to see where an AI agent needs help, where a rule should take over and where I need to make the call.
+
+![The Elvis Loop applied to The Matrix in November 2026. Three checks in place, five partial, one missing. Full description below.](https://raw.githubusercontent.com/CRGSLab/crgslab/main/elvis-loop.png)
+
+<details>
+<summary>Read the nine checks · November 21, 2026 snapshot</summary>
+
+The Matrix is my project board. Each plate shows how much of one check I had built into it at the time.
+
+| # | Check | Status |
+|---|---|---|
+| 1 | Stay involved | In place |
+| 2 | Loops you keep improving | Partial |
+| 3 | Checkers that catch errors | Partial |
+| 4 | Fixed-rule steps | Missing |
+| 5 | Context the agent can use | Partial |
+| 6 | Memory between sessions | Partial |
+| 7 | Quality tests that steer | Partial |
+| 8 | A person checks taste | In place |
+| 9 | Deep subject knowledge | In place |
+
+</details>
+
+*I named the loop after Elvis Saravia of DAIR.AI Academy, whose work inspired its design. Neither he nor DAIR.AI is affiliated with this project.*
+
+## Featured product · [Contract Window for Bob ↗](https://coreyalejandro.com/contract-window-for-bob/)
 
 **IBM TechXchange 2026 · Top 50 · Solo entry**
 
-Contract Window lets you compare what you meant, what you authorized and what the AI actually did.
-
-<details>
-<summary>How the Me Loop works</summary>
-
-I’m Corey Alejandro, a neurodivergent AI safety research engineer. An AI can follow every rule I set and still miss what I meant. That gap is where my research starts.
-
-1. **Ask** a question grounded in that experience.
-2. **Study** it with other people to find out what I missed.
-3. **Publish** the method, evidence and limits.
-4. **Build** the tool the findings call for.
-
-With each new version, I test the same question again.
-
-</details>
+Contract Window puts your original intent, the permissions you gave and the agent’s actions side by side.
 
 <details>
 <summary>Inspect the IBM hackathon entry</summary>
@@ -41,3 +56,4 @@ The ivory C stands for CRGS Lab. Its open curve leaves room for a human decision
 </details>
 
 [Engineering](https://github.com/coreyalejandro) · [UX and learning design](https://github.com/coreyalejandroUX) · [Portfolio](https://coreyalejandro.com) · [LinkedIn](https://www.linkedin.com/in/coreyalejandro/)
+
