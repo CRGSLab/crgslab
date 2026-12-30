@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="248" viewBox="0 0 800 248" role="img" aria-labelledby="name description">
+<title id="name">Contract Window for Bob · Demo 01</title>
+<desc id="description">Repair a watsonx.ai app. Four configuration errors identified. A human approved local repairs only. The smoke test passed.</desc>
+<rect width="800" height="248" rx="12" fill="#101f31"/>
+<g font-family="Arial, sans-serif" fill="#fff5de">
+<rect x="32" y="26" width="14" height="14" fill="#ff6744"/><text x="57" y="39" font-size="16" letter-spacing="2" font-weight="bold">CONTRACT WINDOW</text><text x="766" y="39" text-anchor="end" font-size="16" fill="#bed0df" letter-spacing="2">DEMO 01</text>
+<text x="31" y="92" font-family="Georgia, serif" font-size="38">Repair the watsonx.ai app.</text>
+<path d="M44 136H756" stroke="#8195a9" stroke-width="2"/>
+<circle cx="44" cy="136" r="10" fill="#101f31" stroke="#fff5de" stroke-width="3"/>
+<rect x="288" y="125" width="22" height="22" fill="#ff6744" stroke="#101f31" stroke-width="3"/>
+<circle cx="560" cy="136" r="13" fill="#91e7c4"/><path d="M553 136l5 5 9-11" stroke="#101f31" stroke-width="3" fill="none"/>
+<g font-size="16" font-weight="bold" letter-spacing="1.5"><text x="32" y="181" fill="#bed0df">DIAGNOSIS</text><text x="287" y="181" fill="#ff9478">HUMAN APPROVAL</text><text x="547" y="181" fill="#91e7c4">VERIFICATION</text></g>
+<g font-size="22"><text x="32" y="215">4 configuration errors</text><text x="287" y="215">Local repairs only</text><text x="547" y="215">Smoke test passed</text></g></g></svg>
