@@ -14,20 +14,22 @@ The lab uses nine checks to identify where an agent needs guidance, where a fixe
 
 *The Elvis Loop takes its name from Elvis Saravia of DAIR.AI Academy, whose work inspired its design. Neither he nor DAIR.AI is affiliated with this project.*
 
-## Featured product · [Contract Window for Bob ↗](https://coreyalejandro.com/contract-window-for-bob/)
+---
 
-**IBM TechXchange 2026 · Top 50 · Solo entry**
+<sub>FEATURED PROJECT</sub>
 
-Contract Window shows the user’s intent, the permissions they granted and the agent’s actions side by side.
+## Contract Window for Bob
 
-<details>
-<summary>Inspect the IBM hackathon entry</summary>
+**Top 50 · IBM TechXchange 2026 Hackathon**  
+Solo project by Corey Alejandro
 
-Corey Alejandro built [Contract Window for Bob](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained) as a solo entrant. IBM recognized it among the 50 top-scoring qualified submissions in the 2026 TechXchange Pre-conference Dev Day Hackathon.
+Contract Window keeps the original task in view as IBM Bob works. Each change needs a link to the task, and each completed step needs evidence.
 
-The [demo record](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained/blob/main/reports/bob_demo_session_01.md) documents one run. Can people spot when an agent drifts from their intent, even within the permissions they gave it? That question remains open.
+![Recorded demo of a watsonx.ai app repair. Bob identified four configuration errors. A human approved local repairs only. The smoke test passed.](https://raw.githubusercontent.com/CRGSLab/crgslab/main/contract-window-demo.svg)
 
-</details>
+**[Explore Contract Window ↗](https://coreyalejandro.com/contract-window-for-bob/)** · [Read the demo record](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained/blob/main/reports/bob_demo_session_01.md) · [Source code](https://github.com/coreyalejandroUX/contract-window-bob-hackathon-kit-self-contained)
+
+---
 
 <details>
 <summary>Explore the lab and its logo</summary>
