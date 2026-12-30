@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="350" viewBox="0 0 820 350" role="img" aria-labelledby="title desc">
 <title id="title">The Me Loop</title>
-<desc id="desc">One question guides every study, paper and product. Did the AI do only what I authorized? Ask, study, publish, build, then repeat.</desc>
+<desc id="desc">Intent is the North Star. Did the AI stay true to my intent? Ask, study, publish, build, then repeat.</desc>
 <rect width="820" height="350" rx="10" fill="#fff5de"/>
 <g fill="#102438"><text x="32" y="148" font-family="Georgia,serif" font-size="59" textLength="315" lengthAdjust="spacingAndGlyphs">The Me Loop</text>
 <rect x="354" y="138" width="11" height="11" fill="#ff512a"/>
-<text x="34" y="201" font-family="system-ui,sans-serif" font-size="24">One question guides every<tspan x="34" dy="34">study, paper and product.</tspan></text></g>
+<text x="34" y="201" font-family="system-ui,sans-serif" font-size="24">Intent is the North Star.<tspan x="34" dy="34">At every step, I ask…</tspan></text></g>
 <g transform="translate(387 5)">
 <defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#af3214"/></marker></defs>
 <g fill="none" stroke="#af3214" stroke-width="3" marker-end="url(#m)"><path d="M253 35 Q343 45 353 135"/><path d="M353 201 Q345 292 258 305"/><path d="M161 305 Q74 292 67 201"/><path d="M67 135 Q76 45 164 35"/></g>
 <g text-anchor="middle" fill="#102438" font-family="system-ui,sans-serif" font-size="19" font-weight="650">
 <text x="210" y="40">1 Ask</text><text x="355" y="177">2 Study</text><text x="210" y="313">3 Publish</text><text x="65" y="177">4 Build</text>
 <circle cx="210" cy="170" r="100" fill="#102438"/>
-<g fill="#fff5de" font-family="Georgia,serif" font-size="22" font-weight="400"><text x="210" y="147">Did the AI do</text><text x="210" y="177">only what</text><text x="210" y="207">I authorized?</text></g>
+<g fill="#fff5de" font-family="Georgia,serif" font-size="22" font-weight="400"><text x="210" y="147">Did the AI do</text><text x="210" y="177">stay true to</text><text x="210" y="207">my intent?</text></g>
 <rect x="136" y="90" width="18" height="18" fill="#ff512a"/></g></g></svg>
